@@ -1,0 +1,3 @@
+method,complete_shared_models,classification_sequences,detection_comparisons,average_precision
+PHMM,20,399,7980,0.6058114027536265
+PHQMM,20,399,7980,0.8388206347826617
