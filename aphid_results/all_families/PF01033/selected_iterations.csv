@@ -1,0 +1,2 @@
+iter,cpu_time,loglik,train_da_mean,train_da_std,val_da_mean,val_da_std,configuration
+10,32.3810067,-122175.85021383928,0.04927448426068426,0.014566330698336256,0.04406962858977801,0.015689993081665354,"weak prior (1, 5)"

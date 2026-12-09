@@ -1,0 +1,3 @@
+old_family,old_acc,new_family,new_acc,reference_source,reference_count,reference_complete,old_mean,new_mean,old_std,new_std,lower_mean,lower_std
+JmjN,PF02375,Ribosomal_L34,PF00468,fresh_seed_retrieval,100,True,1014.16,68.7,488.69671003598955,40.57918185473926,True,True
+FATC,PF02260,FixS,PF03597,fresh_seed_retrieval,100,True,2412.41,61.49,1111.2248655875192,9.722648816037736,True,True

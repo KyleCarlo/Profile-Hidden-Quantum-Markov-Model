@@ -1,0 +1,4 @@
+configuration,match_len,max_abs_loglik_difference
+n=n,39,1.9895196601282805e-13
+n=n-5,34,1.9895196601282805e-13
+n=n-10,29,4.263256414560601e-13

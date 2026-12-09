@@ -1,0 +1,7 @@
+configuration,test_da_mean,test_da_std,source_configuration,source_csv
+pHMM,0.3003682811072431,0.0859785749962172,n=n,aphid_results/PF24444/n/test_da_summary.csv
+Reduced pHMM,0.3406561513224342,0.0725920767690293,n=n,results/phmm/n/PF24444/test_da_summary.csv
+w=2,0.3426404297351837,0.0921940356492996,w=2,results/phqmm/w-phqmm/DUF7563_q_da_results.csv
+w=9,0.3609939813613891,0.086282879114151,w=9,results/phqmm/w-phqmm/DUF7563_q_da_results.csv
+w=29,0.3177841603755951,0.0841564834117889,w=29,results/phqmm/w-phqmm/DUF7563_q_da_results.csv
+w=49,0.3067401647567749,0.0779964029788971,w=49,results/phqmm/w-phqmm/DUF7563_q_da_results.csv
