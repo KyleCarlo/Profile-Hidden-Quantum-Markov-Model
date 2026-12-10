@@ -1,0 +1,37 @@
+{
+  "method": "phqmm",
+  "db_hash": "36aa704cba6d1e47220e7631874a59dc99f05ecf9aab2eccfbd9bdb3d89b7085",
+  "family_hash": "48b905354c4f30503af65fd7b091a0fdc11852afecd671943093cb824c04ca0f",
+  "models": {
+    "DUF7563_PF24444": "5156201e96cc4855cd53b6a107d1219569918c02daacec641b4ea6440900f63d",
+    "Ribosomal_L34_PF00468": "ea1ec953a09ca0468fe63b48eb819e26b0e49a78eba5a3c2e76f1930efe112a0",
+    "KOW_PF00467": "c48a20635634dc20bad8f7c0a3c4e16a4a2ea66b024731de097df9bf93a6a937",
+    "MerR_PF00376": "6c524dbe705ee6e898fad07d8a2bbbad727edc55b515cee4bdaf48dbf7aad33f",
+    "SapB_2_PF03489": "af5262f298d33e63ef36b0d5c3895fccda5676d9bfa376b5984c969199f6f7f5",
+    "DnaJ_C_2_PF27439": "7d2fc51f081b9ca11cc10abe64d54557afd25778f54e06307c3202a7713dbf7a",
+    "DUF1232_PF06803": "1e949635e7a29e638d5cc6a870b30439ff34384fd0888cd2d1ebe2b3c110229a",
+    "DUF1328_PF07043": "1892fc9cef60a6e823eb1136e0f2152f05e294601bad108297b2e24893ffaa88",
+    "DUF5808_PF19124": "658edd41ab5f7b8b8b0ad5f43d721d41e805797d0a854905ec6ffb538b8a6e32",
+    "E3_binding_PF02817": "2935a1c796bd58ae75b50dec7b064c2008d139f2ebb3c1cd99c0f10c2e83aba7",
+    "FixS_PF03597": "3f41cfbde4b8775bf92cca3f1f2a81d89acd663a4fedc8b398b2f8e59705d1a7",
+    "Histone_H2A_C_PF16211": "d03bb1550f839dc3f68ef79f4f87ec9fcf79176b6df9ec46ca0abd7e4ae39743",
+    "LeuD_C_PF27434": "ce4e685c60837fb69a816ac2104949595f125cd54966add7a18e163da4cbc6ab",
+    "MutS_C_PF27441": "b8b485707d09fb52c4f893bd314a4464350a1af31e12cdea15334e53d1dce240",
+    "Nuo9p5_PF30687": "88f8957293c3d9a906f2d70528da5a42ba081c60731ff12b7154a5d74cd23c25",
+    "Ribosomal_uL15_N_PF29471": "8d65ccd1580f048dfc25b2cd0da55401498c00c0876e5fd5b61eda6cf1bedeed",
+    "Se-cys_synth_N_PF12390": "9d2d298e4d1cf850484ae797cee3ea722fd3ec278a9b84fa0fe247085de783a5",
+    "Sigma70_r1_2_PF00140": "96f120c9a541e7782622033b15a35748178748c641e02b6a3f6146fa4dc5400c",
+    "Somatomedin_B_PF01033": "c858d96e4db59708896f260ebff43dd7c11f7c1888e5c72b9e33192e97480e8d",
+    "YqhI_PF23678": "c186e90b3f7fc0a5eaecfe2a3a2b26eff1ffdd7d15c5c74a5199cfc4c1fe754d"
+  },
+  "changed": [],
+  "n_null": 200,
+  "seed": 42,
+  "reuse": true,
+  "code_hash": "388482a2e485c19d3f39182430a603bead34d33da2727b6a61f3e0717cad76ef",
+  "old_hashes": {
+    "old_csv": "6baa41484edca59bde6ce5fe1dff242b7a77dce2aea6ef8fc2d6daf1c945733c",
+    "old_db": "78b57ebe1be80b2c55a591b1ca3f2a35c37eb877e7575d044a5f5a33a5f730d0"
+  },
+  "old_model_hashes": {}
+}

@@ -1,0 +1,4 @@
+method,rows,test_sequences,dummy_sequences,complete_models,shared_models
+pHMM,8400,420,20,20,20
+Reduced pHMM,8400,420,20,20,20
+pHQMM,8400,420,20,20,20

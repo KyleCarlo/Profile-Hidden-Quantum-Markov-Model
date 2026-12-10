@@ -1,0 +1,4 @@
+method_a,method_b,common_ids,matching_metadata,mismatched_metadata
+pHMM,Reduced pHMM,420,72,348
+pHMM,pHQMM,420,72,348
+Reduced pHMM,pHQMM,420,420,0
