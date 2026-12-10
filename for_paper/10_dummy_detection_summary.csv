@@ -1,0 +1,4 @@
+method,dummy_sequences,model_sequence_pairs,false_positive_hits,false_positive_rate,rejected_proteins,rejection_rate
+pHMM,20,400,4,0.01,17,0.85
+Reduced pHMM,20,400,8,0.02,15,0.75
+pHQMM,20,400,22,0.055,12,0.6

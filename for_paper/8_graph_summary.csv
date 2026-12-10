@@ -1,0 +1,4 @@
+method,models_compared,classification_sequences,detection_comparisons,detection_avg_precision
+pHMM,20,400,8400,0.8624254719929555
+Reduced pHMM,20,400,8400,0.7347486622821485
+pHQMM,20,400,8400,0.9121727707712318
