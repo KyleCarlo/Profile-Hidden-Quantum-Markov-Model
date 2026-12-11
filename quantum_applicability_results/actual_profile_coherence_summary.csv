@@ -1,0 +1,7 @@
+family,model,category,group,pair_count,mean_l1,mean_pair_magnitude,peak_pair_magnitude,mean_fraction_of_full_l1,neighbor_max,distant_min
+PF24444,"Trained pHQMM (original, approximate)",MM,Match–match,703,4.377295968070437,0.003113297274587793,0.006966378168040698,0.2881394153769998,1,5
+PF24444,"Trained pHQMM (original, approximate)",MI,Match–insertion,1482,8.355535879519332,0.0028190067069903276,0.005512658463218805,0.4950629670055582,1,5
+PF24444,"Trained pHQMM (original, approximate)",II,Insertion–insertion,741,3.493326486551058,0.0023571703687928864,0.00572777365085619,0.17837228007313066,1,5
+PF24444,"Trained pHQMM (original, approximate)",MM_neighbor,Neighboring match positions,37,0.4703958044231055,0.006356700059771695,0.017187062185418555,0.044849280168002485,1,5
+PF24444,"Trained pHQMM (original, approximate)",MM_distant,Distant match positions,561,3.026610606158691,0.0026975139092323447,0.006565597433614922,0.18181592315322606,1,5
+PF24444,"Trained pHQMM (original, approximate)",boundary,Boundary-involving pairs,155,0.7379716941614507,0.0023805538521337118,0.011006129117629717,0.038425337544311294,1,5

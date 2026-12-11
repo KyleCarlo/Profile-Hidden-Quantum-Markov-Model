@@ -1,0 +1,3 @@
+model,version,N,symbols,total_K,completeness_error,relative_completeness_error,min_effect_eig,min_I_minus_effect_eig,valid,strict_valid,tolerance
+Trained pHQMM,original,79,21,42,5.811400392734106e-05,6.538336269301886e-06,-2.0286647742147972e-16,0.053432692442265055,True,False,0.0001
+Trained pHQMM,corrected,79,21,42,2.821751502916297e-14,3.17471847535095e-15,-1.8647301236090053e-16,0.0534309399531546,True,True,1e-09
