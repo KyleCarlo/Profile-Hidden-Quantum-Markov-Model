@@ -1,0 +1,2 @@
+family,reference_length,internal_hqmm_matches,fasta_path,alignment_path,n_proteins,alignment_source,reference_accession,hmm_sha256,hmm_source,hmm_path,alignment_sha256,rf_match_columns
+PF06803,37,36,reference_alignments/PF06803_test.fasta,reference_alignments/PF06803.sto,20,existing Stockholm (verify provenance),PF06803.19,6550a7ee8565815b18c9ae22386efa4a48b7a8c6d187e610a2f166e0591e326f,local HMM (verify provenance),reference_alignments/PF06803.hmm,570bede4bc3df983095970d5b2dedd6e6ffce7d241d1227a25697062bd67bb8a,37

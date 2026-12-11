@@ -1,0 +1,4 @@
+role,sequence_id,selection_rank,manual_override,event_present,match_count,insertion_count,deletion_count,terminal_missing_count,flank_count,longest_insertion,longest_deletion,coverage,length,reference_length,insertion_rate,deletion_rate,match_identity,match-rich_rank,insertion-rich_rank,deletion-rich_rank
+match-rich,6_1,1,False,True,37.0,0.0,0.0,0.0,281.0,0.0,0.0,1.0,318.0,37.0,0.0,0.0,,1.0,5.0,2.0
+insertion-rich,6_16,1,False,True,31.0,1.0,0.0,6.0,140.0,1.0,0.0,0.8378378378378378,172.0,37.0,0.03125,0.0,,20.0,1.0,20.0
+deletion-rich,6_15,1,False,True,34.0,0.0,1.0,2.0,165.0,0.0,1.0,0.918918918918919,199.0,37.0,0.0,0.02702702702702703,,15.0,17.0,1.0

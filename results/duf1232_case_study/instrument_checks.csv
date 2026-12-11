@@ -1,0 +1,2 @@
+family,N,symbols,total_K,completeness_error,relative_completeness_error,min_effect_eig,min_I_minus_effect_eig,valid
+PF06803,75,21,42,5.248007987179607e-05,6.059877648214904e-06,-3.572564330047575e-16,0.020787421851598056,True
